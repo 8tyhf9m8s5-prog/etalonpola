@@ -1,4 +1,4 @@
-const WORKER_URL = "https://sparkling-wave-e71a.j7mg9srd84.workers.dev";
+const WORKER_URL = "https://api.etalonpola.ru";
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("leadForm");
   if (!form) return;
