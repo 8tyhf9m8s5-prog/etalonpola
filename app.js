@@ -1,4 +1,4 @@
-const WORKER_URL = "https://sparkling-wave-e71a.jfm9tudd84.workers.dev";
+const WORKER_URL = "https://sparkling-wave-e71a.j7mg9srd84.workers.dev";
 document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("leadForm");
   if (!form) return;
