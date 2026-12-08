@@ -131,7 +131,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const revGrid = document.getElementById("avitoReviews");
   if (revGrid) {
     let cards = "";
-    for (let i = 1; i <= 18; i++) {
+    for (let i = 1; i <= 9; i++) {
       cards += `<div class="card" style="padding:10px;cursor:zoom-in" onclick="openRev('images/rev-${i}.png')"><img src="images/rev-${i}.png" alt="Отзыв с Авито №${i}" loading="lazy" style="width:100%;border-radius:8px"></div>`;
     }
     revGrid.innerHTML = cards;
