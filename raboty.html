@@ -1,6 +1,52 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0"><title>Наши работы по укладке полов — ЭТАЛОН ПОЛА</title><meta name="description" content="Примеры укладки ламината, клеевого и замкового кварц-винила, линолеума и плинтусов."><link rel="stylesheet" href="style.css"></head><body>
-<header><div class="container header-inner"><a href="index.html" class="logo">ЭТАЛОН <span>ПОЛА</span></a><nav><a href="index.html">Главная</a><a href="uslugi.html">Услуги</a><a href="ceny.html">Цены</a><a href="raboty.html">Наши работы</a><a href="kontakty.html">Контакты</a></nav><div class="header-cta"><a href="tel:+79694289101" class="phone-link">+7 969 428-91-01</a><a href="#calc" class="btn btn-gold">Рассчитать</a></div></div></header>
-<section class="hero"><div class="container hero-grid"><div><div class="badge">Расчёт стоимости работ за 5 минут</div><h1>Выполненные объекты по укладке полов</h1><p>Примеры укладки ламината, клеевого и замкового кварц-винила, линолеума и плинтусов.</p><div class="hero-actions"><a href="#calc" class="btn btn-gold">Рассчитать стоимость</a><a href="tel:+79694289101" class="btn btn-outline">Позвонить: +7 969 428-91-01</a></div></div><div class="hero-card"><h3>Почему выбирают «ЭТАЛОН ПОЛА»</h3><ul class="hero-list"><li>Предварительный расчёт стоимости по фото или размерам за 5 минут</li><li>Профессиональный инструмент для чистого реза и стыковки</li><li>Точный расчёт стоимости до начала работ</li><li>Аккуратная укладка в квартирах, домах и офисах</li></ul></div></div></section>
-<section><div class="container"><h2>Основные услуги и цены</h2><div class="grid-3"><div class="card"><h3>Укладка ламината</h3><p>Прямая и диагональная укладка с подложкой, аккуратная подрезка у стен и труб.</p><div class="price-tag">от <span>350 ₽/м²</span></div></div><div class="card"><h3>Кварц-винил и SPC</h3><p>Укладка замкового и клеевого кварц-винила, ПВХ-плитки и SPC на клей.</p><div class="price-tag">от <span>400 ₽/м²</span></div></div><div class="card"><h3>Линолеум и плинтусы</h3><p>Раскрой и укладка линолеума, холодная сварка швов, установка плинтусов и порогов.</p><div class="price-tag">от <span>250 ₽</span></div></div></div></div></section>
-<section id="calc" class="bg-dark"><div class="container"><h2>Расчёт стоимости за 5 минут</h2><p class="section-sub">Оставьте параметры помещения или прикрепите фото пола — рассчитаем точную стоимость за 5 минут.</p><div class="form-box"><form id="leadForm"><div class="form-grid"><div class="form-group"><label>Ваше имя *</label><input type="text" name="name" required></div><div class="form-group"><label>Телефон *</label><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></div><div class="form-group"><label>Ваш город *</label><input type="text" name="city" placeholder="Укажите город" required></div><div class="form-group"><label>Покрытие</label><select name="service"><option>Ламинат</option><option>Кварц-винил / SPC (замок)</option><option>Кварц-винил / ПВХ-плитка (клей)</option><option>Линолеум / ковролин</option><option>Установка плинтуса и порогов</option></select></div></div><div class="form-grid"><div class="form-group"><label>Площадь (м²)</label><input type="text" name="area" placeholder="Например, 45"></div><div class="form-group"><label>Фото объекта (по желанию)</label><input type="file" name="photos" accept="image/*" multiple></div></div><div class="form-group"><label>Комментарий</label><textarea name="comment" rows="2" placeholder="Какое основание, нужен ли демонтаж или плинтус..."></textarea></div><button type="submit" class="btn btn-gold" style="width:100%;">Получить расчёт стоимости</button><div id="formStatus" class="status-msg"></div></form></div></div></section>
-<footer><div class="container"><div class="footer-grid"><div><h4>ЭТАЛОН ПОЛА</h4><p>Профессиональная укладка ламината, кварц-винила, SPC, линолеума и установка плинтусов.</p><p style="margin-top:8px;"><a href="tel:+79694289101">+7 969 428-91-01</a></p></div><div><h4>Разделы</h4><ul><li><a href="uslugi.html">Услуги</a></li><li><a href="ceny.html">Цены</a></li><li><a href="raboty.html">Наши работы</a></li><li><a href="kontakty.html">Контакты</a></li></ul></div><div><h4>Режим работы</h4><p>Ежедневно с 08:00 до 21:00</p><p>Выезд мастера на замер</p></div></div><div class="copy"><span>© 2026 ЭТАЛОН ПОЛА</span><span>+7 969 428-91-01</span></div></div></footer><div class="mobile-bar"><a href="tel:+79694289101" class="btn-dark">Позвонить</a><a href="#calc" class="btn-gold">Рассчитать</a></div><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Выполненные работы и отзывы — ЭТАЛОН ПОЛА</title>
+  <meta name="description" content="Примеры выполненных объектов по укладке кварцвинила, паркетной доски и ламината и отзывы заказчиков ЭТАЛОН ПОЛА.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html"><span></span>ЭТАЛОН ПОЛА</a>
+    <nav class="menu">
+      <a href="index.html">Главная</a>
+      <a class="" href="uslugi.html">Услуги</a>
+      <a class="" href="ceny.html">Цены</a>
+      <a class="active" href="raboty.html">Работы</a>
+      <a class="" href="kontakty.html">Контакты</a>
+    </nav>
+    <div class="head-cta">
+      <a class="phone-link" data-phone href="tel:+79694289101">+7 969 428-91-01</a>
+      <a class="btn btn-dark btn-sm" href="index.html#calc">Расчёт за 5 мин</a>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero" style="padding-bottom:24px">
+    <div class="wrap">
+      <div class="badge"><b>●</b> Работаем по всей России • Расчёт за 5 минут</div>
+      <h1>Выполненные объекты и отзывы</h1>
+      <p class="lead">Реализованные проекты и оценки наших заказчиков.</p>
+    </div>
+  </section>
+  <section style="background:#fff;border-top:1px solid var(--line)"><div class="wrap"><h2>Объекты</h2><p class="sub">Фото и параметры выполненных работ</p><div id="worksList" class="grid-3"></div><h2 style="margin-top:40px">Отзывы</h2><p class="sub">Проверенные отзывы клиентов</p><div id="reviewsList" class="grid-3"></div></div></section>
+</main>
+<footer>
+  <div class="wrap foot-grid">
+    <div><h4>ЭТАЛОН ПОЛА</h4><p>Сервис организации работ по укладке напольных покрытий по всей России. Расчёт стоимости за 5 минут, подбор проверенных мастеров и контроль качества.</p></div>
+    <div><h4>Разделы</h4><a href="uslugi.html">Услуги</a><a href="ceny.html">Цены на укладку</a><a href="raboty.html">Выполненные работы</a><a href="kontakty.html">Контакты и реквизиты</a></div>
+    <div><h4>Контакты</h4><a data-phone href="tel:+79694289101">+7 969 428-91-01</a><a href="mailto:igor-lebedev21@mail.ru">igor-lebedev21@mail.ru</a><p>Ежедневно с 09:00 до 21:00</p></div>
+  </div>
+  <div class="wrap legal">ИП / Самозанятый (НПД): Лебедев Игорь Сергеевич • ИНН 184003578535 • Информация на сайте не является публичной офертой.</div>
+</footer>
+<div class="mob-bar">
+  <a class="btn btn-outline btn-sm" data-phone href="tel:+79694289101">Позвонить</a>
+  <a class="btn btn-gold btn-sm" href="index.html#calc">Расчёт за 5 мин</a>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
