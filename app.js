@@ -2,7 +2,6 @@ document.addEventListener("DOMContentLoaded", () => {
   if (typeof SITE_DATA === "undefined") return;
   const workerUrl = "https://" + SITE_DATA.workerHost;
 
-  // Динамическая подстановка контактов и кнопок мессенджеров (только если заданы валидные ссылки)
   document.querySelectorAll("[data-phone]").forEach(el => {
     el.textContent = SITE_DATA.phoneDisplay;
     if (el.tagName === "A") el.href = SITE_DATA.phoneHref;
@@ -20,15 +19,15 @@ document.addEventListener("DOMContentLoaded", () => {
     msgWrap.innerHTML = html;
   }
 
-  // Рендер карточек услуг из data.js
   const srvBox = document.getElementById("servicesList");
   if (srvBox) {
+    const isMain = !!document.getElementById("leadForm");
     srvBox.innerHTML = SITE_DATA.services.map(s => `
       <article class="card">
         <span class="tag">${s.price}</span>
         <h3>${s.title}</h3>
         <p>${s.desc}</p>
-        <a href="#calc" class="btn btn-outline btn-sm" data-pick="${s.title}">Рассчитать за 5 минут</a>
+        <a href="${isMain ? "#calc" : "index.html#calc"}" class="btn btn-outline btn-sm" data-pick="${s.title}">Рассчитать за 5 минут</a>
       </article>
     `).join("");
     srvBox.querySelectorAll("[data-pick]").forEach(btn => {
@@ -39,40 +38,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Рендер портфолио из data.js
-  const workBox = document.getElementById("worksList");
-  if (workBox) {
-    if (!SITE_DATA.works.length) {
-      workBox.innerHTML = `<div class="card slot-empty full"><strong>Раздел выполненных объектов обновляется</strong><p style="margin:6px 0 0">Добавьте фото и описание объектов в массив <code>works</code> файла <code>data.js</code> — карточки появятся здесь автоматически.</p></div>`;
-    } else {
-      workBox.innerHTML = SITE_DATA.works.map(w => `
-        <article class="card">
-          ${w.img ? `<img src="${w.img}" alt="${w.title}" style="border-radius:10px;margin-bottom:12px;aspect-ratio:16/10;object-fit:cover">` : ""}
-          <span class="tag">${w.area} • ${w.term}</span>
-          <h3>${w.title}</h3>
-          <p>${w.task}</p>
-        </article>
-      `).join("");
-    }
-  }
-
-  // Рендер отзывов из data.js
-  const revBox = document.getElementById("reviewsList");
-  if (revBox) {
-    if (!SITE_DATA.reviews.length) {
-      revBox.innerHTML = `<div class="card slot-empty full"><strong>Раздел отзывов подготовлен</strong><p style="margin:6px 0 0">Добавьте проверенные отзывы в массив <code>reviews</code> файла <code>data.js</code> — они автоматически отобразятся на странице.</p></div>`;
-    } else {
-      revBox.innerHTML = SITE_DATA.reviews.map(r => `
-        <article class="card">
-          <span class="tag">${r.source}</span>
-          <h3>${r.author}</h3>
-          <p style="margin:0">${r.text}</p>
-        </article>
-      `).join("");
-    }
-  }
-
-  // Рендер FAQ из data.js
   const faqBox = document.getElementById("faqList");
   if (faqBox) {
     faqBox.innerHTML = SITE_DATA.faq.map(f => `
@@ -83,7 +48,6 @@ document.addEventListener("DOMContentLoaded", () => {
     `).join("");
   }
 
-  // Отправка формы в Telegram через шлюз api.etalonpola.ru
   const form = document.getElementById("leadForm");
   if (form) {
     form.addEventListener("submit", async (e) => {
@@ -99,7 +63,7 @@ document.addEventListener("DOMContentLoaded", () => {
         "",
         "Имя: " + form.name.value,
         "Телефон: " + form.phone.value,
-        "Город: " + (form.city ? form.city.value : "-"),
+        "Город: " + form.city.value,
         "Покрытие: " + (form.service ? form.service.value : "-"),
         "Площадь: " + (form.area && form.area.value ? form.area.value + " м²" : "Не указана"),
         "Комментарий: " + (form.comment && form.comment.value ? form.comment.value : "-"),
@@ -129,7 +93,7 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         status.className = "status-msg status-ok";
-        status.textContent = "Заявка принята! Рассчитаем стоимость и свяжемся с вами в течение 5 минут в рабочее время.";
+        status.textContent = "Заявка принята! Рассчитаем стоимость и свяжемся с вами в течение 5 минут.";
         form.reset();
       } catch (err) {
         clearTimeout(timer);
