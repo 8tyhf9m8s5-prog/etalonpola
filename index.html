@@ -49,7 +49,6 @@
       </div>
 
       </section>", pos) + len("</section>")
-    f.write(idx)
 
 # 4. Наполняем ceny.html факторами расчёта и формой (с обязательным полем Город)
     ceny = f.read()
@@ -75,16 +74,12 @@
     </form>
   </div>
 </div></section>'''
-if s1 != -1:
-    f.write(ceny)
 
 print("ALL_FILES_UPDATED_SUCCESSFULLY")
 PY
-rm -f raboty.html
 
 import glob
 
-    f.write('''const SITE_DATA = {
   brand: "ЭТАЛОН ПОЛА",
   phoneDisplay: "+7 969 428-91-01",
   phoneHref: "tel:+79694289101",
