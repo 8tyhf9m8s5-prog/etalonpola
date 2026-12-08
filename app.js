@@ -106,3 +106,20 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const revGrid = document.getElementById("avitoReviews");
+  if (!revGrid) return;
+  let cards = "";
+  for (let i = 1; i <= 9; i++) {
+    cards += `<div class="card" style="padding:10px;cursor:zoom-in" onclick="openRev('images/rev-${i}.png')"><img src="images/rev-${i}.png" alt="Отзыв с Авито №${i}" loading="lazy" style="width:100%;border-radius:8px"></div>`;
+  }
+  revGrid.innerHTML = cards;
+});
+function openRev(src) {
+  const m = document.createElement("div");
+  m.style.cssText = "position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:999;display:flex;align-items:center;justify-content:center;padding:16px;cursor:zoom-out";
+  m.innerHTML = `<img src="${src}" style="max-width:100%;max-height:92vh;border-radius:12px;background:#fff">`;
+  m.onclick = () => m.remove();
+  document.body.appendChild(m);
+}
