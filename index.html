@@ -49,15 +49,10 @@
       </div>
 
       </section>", pos) + len("</section>")
-        if sec_start != -1 and sec_end != -1:
-            idx = idx[:sec_start] + idx[sec_end:]
-with open("index.html", "w", encoding="utf-8") as f:
     f.write(idx)
 
 # 4. Наполняем ceny.html факторами расчёта и формой (с обязательным полем Город)
-with open("ceny.html", "r", encoding="utf-8") as f:
     ceny = f.read()
-ceny_block = '''<section style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
   <div id="servicesList" class="grid-3"></div>
   <div class="grid-2" style="margin-top:32px;align-items:start">
     <div class="card" style="background:var(--bg)">
@@ -80,21 +75,15 @@ ceny_block = '''<section style="background:#fff;border-top:1px solid var(--line)
     </form>
   </div>
 </div></section>'''
-s1 = ceny.find('<section style="background:#fff')
-s2 = ceny.find('</section>', s1) + len('</section>')
 if s1 != -1:
-    ceny = ceny[:s1] + ceny_block + ceny[s2:]
-with open("ceny.html", "w", encoding="utf-8") as f:
     f.write(ceny)
 
 print("ALL_FILES_UPDATED_SUCCESSFULLY")
 PY
 rm -f raboty.html
 
-cd ~/Desktop/etalonpola_v2 && cat << 'EOF' > fix.py
 import glob
 
-with open("data.js", "w", encoding="utf-8") as f:
     f.write('''const SITE_DATA = {
   brand: "ЭТАЛОН ПОЛА",
   phoneDisplay: "+7 969 428-91-01",
