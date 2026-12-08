@@ -132,7 +132,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (revGrid) {
     let cards = "";
     for (let i = 1; i <= 9; i++) {
-      cards += `<div class="card" style="padding:10px;cursor:zoom-in" onclick="openRev('images/rev-${i}.png')"><img src="images/rev-${i}.png" alt="Отзыв с Авито №${i}" loading="lazy" style="width:100%;border-radius:8px"></div>`;
+      cards += `<div class="card" style="padding:10px;cursor:zoom-in" onclick="openRev('images/ans-${i}.png')"><img src="images/ans-${i}.png" alt="Отзыв с Авито №${i}" loading="lazy" style="width:100%;border-radius:8px"></div>`;
     }
     revGrid.innerHTML = cards;
   }
