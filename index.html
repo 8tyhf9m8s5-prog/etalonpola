@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>ЭТАЛОН ПОЛА — Профессиональная укладка напольных покрытий по всей России</title>
-  <meta name="description" content="Организация укладки кварцвинила, паркетной доски, ламината и линолеума по всей России. Точный расчёт стоимости по фото или размерам за 5 минут. Договор, НПД/ИП.">
+  <title>ЭТАЛОН ПОЛА — Профессиональная укладка напольных покрытий</title>
+  <meta name="description" content="Профессиональная укладка кварцвинила, паркетной доски, ламината и линолеума из материала заказчика. Точный расчёт стоимости по фото или размерам за 5 минут.">
   <link rel="canonical" href="https://etalonpola.ru">
   <link rel="icon" href="images/logo.png" type="image/png">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Service","name":"ЭТАЛОН ПОЛА — укладка напольных покрытий","provider":{"@type":"Organization","name":"ЭТАЛОН ПОЛА","telephone":"+79694289101","email":"igor-lebedev21@mail.ru","taxID":"184003578535"},"areaServed":"RU"}
+  {"@context":"https://schema.org","@type":"Service","name":"ЭТАЛОН ПОЛА — укладка напольных покрытий","provider":{"@type":"Organization","name":"ЭТАЛОН ПОЛА","telephone":"+79694289101","email":"igor-lebedev21@mail.ru","taxID":"184003578535"}}
   </script>
 </head>
 <body>
@@ -20,7 +20,6 @@
       <a class="active" href="index.html">Главная</a>
       <a href="uslugi.html">Услуги</a>
       <a href="ceny.html">Цены</a>
-      <a href="raboty.html">Работы</a>
       <a href="kontakty.html">Контакты</a>
     </nav>
     <div class="head-cta">
@@ -34,9 +33,9 @@
   <section class="hero">
     <div class="wrap hero-grid">
       <div>
-        <div class="badge"><b>●</b> Работаем по всей России • Расчёт за 5 минут</div>
+        <div class="badge"><b>●</b> Расчёт стоимости за 5 минут по фото или размерам</div>
         <h1>Профессиональная укладка напольных покрытий</h1>
-        <p class="lead">Организуем аккуратный монтаж кварцвинила, паркетной доски, ламината и линолеума проверенными мастерами. Прозрачная смета до начала работ, соблюдение технологии и официальный договор.</p>
+        <p class="lead">Выполняем аккуратный монтаж кварцвинила, паркетной доски, ламината и линолеума из материала заказчика. Прозрачный расчёт до начала работ и соблюдение технологии укладки.</p>
         <div class="cta-row">
           <a class="btn btn-gold" href="#calc">Рассчитать стоимость за 5 минут</a>
           <a class="btn btn-outline" data-phone href="tel:+79694289101">+7 969 428-91-01</a>
@@ -44,8 +43,8 @@
         <div id="messengerLinks" class="cta-row" style="margin-top:-10px"></div>
         <div class="trust-strip">
           <div class="trust-item"><strong>5 минут</strong><span>расчёт по фото или размерам</span></div>
-          <div class="trust-item"><strong>По договору</strong><span>НПД / ИП, чеки и акты</span></div>
-          <div class="trust-item"><strong>Вся Россия</strong><span>подбор бригады под ваш город</span></div>
+          <div class="trust-item"><strong>Официально</strong><span>НПД / ИП, чеки и акты</span></div>
+          <div class="trust-item"><strong>Без доплат</strong><span>точная смета до старта работ</span></div>
         </div>
       </div>
 
@@ -55,155 +54,146 @@
         <ul class="list">
           <li>Предварительный расчёт стоимости по фото или размерам за 5 минут</li>
           <li>Проверка ровности, влажности и прочности основания перед укладкой</li>
-          <li>Подбор проверенного мастера или бригады под ваш тип покрытия и сроки</li>
-          <li>Рекомендации по клею, грунтовке и подложке без переплаты за лишнее</li>
-          <li>Фиксация объёма и стоимости работ до выезда на объект</li>
-        </ul>
-        <div style="margin-top:18px;padding-top:14px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:10px">
-          <span style="font-size:13px;color:var(--muted)">Приём заявок ежедневно</span>
-          <a class="btn btn-dark btn-sm" href="ceny.html">Смотреть прайс →</a>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-    <div class="wrap">
-      <h2>Услуги по укладке напольных покрытий</h2>
-      <p class="sub">Выберите покрытие — рассчитаем точную смету с учётом подготовки основания и расходников</p>
-      <div id="servicesList" class="grid-3"></div>
-    </div>
-  </section>
+cd ~/Desktop/etalonpola_v2 && python3 - << 'PY'
+import glob
 
-  <section>
-    <div class="wrap">
-      <h2>Как мы работаем</h2>
-      <p class="sub">Понятный порядок без скрытых доплат в процессе монтажа</p>
-      <div class="steps">
-        <div class="card"><div class="step-num">1</div><h3>Заявка за 1 минуту</h3><p>Укажите площадь, покрытие и при желании прикрепите фото пола.</p></div>
-        <div class="card"><div class="step-num">2</div><h3>Расчёт за 5 минут</h3><p>Оцениваем объём работ, называем стоимость и согласовываем выезд мастера.</p></div>
-        <div class="card"><div class="step-num">3</div><h3>Подготовка и укладка</h3><p>Мастер проверяет стяжку, подготавливает основание и выполняет монтаж.</p></div>
-        <div class="card"><div class="step-num">4</div><h3>Приёмка и расчёт</h3><p>Проверяете качество стыков, углов и примыканий, закрываем договор.</p></div>
-      </div>
-    </div>
-  </section>
+# 1. Обновляем data.js: убираем цены, города и упоминания мастеров
+with open("data.js", "w", encoding="utf-8") as f:
+    f.write('''const SITE_DATA = {
+  brand: "ЭТАЛОН ПОЛА",
+  phoneDisplay: "+7 969 428-91-01",
+  phoneHref: "tel:+79694289101",
+  email: "igor-lebedev21@mail.ru",
+  inn: "184003578535",
+  telegramUrl: "",
+  maxUrl: "",
+  metrikaId: "",
+  workerHost: "api." + "etalonpola.ru",
+  services: [
+    { id: "spc", title: "Укладка кварцвинила и SPC", price: "Расчёт за 5 минут", desc: "Замковой и клеевой кварцвинил из материала заказчика, подрезка под дверные коробки, стыковка без порожков." },
+    { id: "parquet", title: "Укладка паркетной доски", price: "Расчёт за 5 минут", desc: "Плавающий способ и приклеивание к основанию на клей с контролем влажности стяжки." },
+    { id: "laminate", title: "Укладка ламината", price: "Расчёт за 5 минут", desc: "Прямая и диагональная раскладка, укладка подложки и сборка замковых соединений без зазоров." },
+    { id: "linoleum", title: "Настил линолеума и ковролина", price: "Расчёт за 5 минут", desc: "Раскрой, фиксация, холодная сварка швов для жилых и коммерческих помещений." },
+    { id: "prep", title: "Подготовка основания", price: "Расчёт за 5 минут", desc: "Шлифовка перепадов, обеспыливание, грунтование и локальное выравнивание перед укладкой." },
+    { id: "skirting", title: "Монтаж плинтуса и порожков", price: "Расчёт за 5 минут", desc: "Установка МДФ, дюрополимера, алюминиевого профиля и аккуратная подрезка углов." }
+  ],
+  works: [],
+  reviews: [],
+  faq: [
+    { q: "Как происходит расчёт стоимости за 5 минут?", a: "Вы отправляете площадь, тип покрытия и при желании фото основания — мы сразу оцениваем объём работ и называем ориентировочную стоимость." },
+    { q: "Работаете из материала заказчика?", a: "Да, мы выполняем профессиональный монтаж напольных покрытий из вашего материала и при необходимости подскажем по совместимости клея, грунтовки и подложки." },
+    { q: "Как оформляется оплата?", a: "Работаем официально (НПД / ИП Лебедев И. С., ИНН 184003578535), формируем чеки и закрывающие документы для частных заказчиков и организаций." }
+  ]
+};
+''')
 
-  <section id="calc" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-    <div class="wrap grid-2" style="align-items:start">
-      <div>
-        <h2>Расчёт стоимости за 5 минут</h2>
-        <p class="sub">Оставьте параметры помещения или прикрепите фото пола — рассчитаем точную стоимость за 5 минут и согласуем выезд мастера.</p>
-        <div class="card" style="background:var(--bg)">
-          <h3 style="margin-bottom:10px">Почему удобно отправить фото пола</h3>
-          <ul class="list">
-            <li>Сразу видно состояние стяжки и необходимость шлифовки или грунтовки</li>
-            <li>Точнее оцениваем сложность подрезки, дверных проёмов и примыканий</li>
-            <li>Называем реальную вилку цены до выезда на объект</li>
-          </ul>
-        </div>
-      </div>
+# 2. Чистим все HTML-файлы от старых формулировок и убираем пустой раздел Работы из меню
+replacements = [
+    ("Расчёт стоимости за 5 минут по фото или размерам", "Расчёт стоимости за 5 минут по фото или размерам"),
+    ("", ""),
+    ("с соблюдением технологии", "с соблюдением технологии"),
+    ("исполнителей", "исполнителей"),
+    ("время проведения работ", "время проведения работ"),
+    ("начала работ", "начала работ"),
+    ("оценка по фото и размерам", "оценка по фото и размерам"),
+    ("прозрачные условия", "прозрачные условия"),
+    ("Официально", "Официально"),
+    ("оформляем закрывающие документы", "оформляем закрывающие документы"),
+    ("прозрачной сметой до начала работ", "прозрачной сметой до начала работ"),
+    ("Приём заявок через сайт и по телефону", "Приём заявок через сайт и по телефону"),
+    ('', ''),
+    ('', ''),
+]
 
-      <form id="leadForm" class="card form-grid">
-        <div>
-          <label>Ваше имя *</label>
-          <input type="text" name="name" placeholder="Например, Александр" required>
-        </div>
-        <div>
-          <label>Телефон *</label>
-          <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
-        </div>
-        <div>
-          <label>Город *</label>
-          <input type="text" name="city" placeholder="Ваш город" required>
-        </div>
-        <div>
-          <label>Тип покрытия</label>
-          <select name="service">
-            <option>Укладка кварцвинила и SPC</option>
-            <option>Укладка паркетной доски</option>
-            <option>Укладка ламината</option>
-            <option>Настил линолеума и ковролина</option>
-            <option>Подготовка основания</option>
-            <option>Монтаж плинтуса и порожков</option>
-          </select>
-        </div>
-        <div>
-          <label>Площадь, м²</label>
-          <input type="number" name="area" placeholder="Например, 45">
-        </div>
-        <div>
-          <label>Фото пола / плана (по желанию)</label>
-          <input type="file" name="photos" accept="image/*" multiple>
-        </div>
-        <div class="full">
-          <label>Комментарий (тип стяжки, сроки)</label>
-          <textarea name="comment" rows="2" placeholder="Например: новостройка, стяжка от застройщика, нужно уложить на следующей неделе"></textarea>
-        </div>
-        <div class="full">
-          <button type="submit" class="btn btn-gold" style="width:100%">Получить расчёт за 5 минут</button>
-          <div id="formStatus" class="status-msg"></div>
-          <p style="font-size:12px;color:var(--muted);margin:8px 0 0">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</p>
-        </div>
-      </form>
-    </div>
-  </section>
+for path in glob.glob("*.html"):
+    if path == "raboty.html":
+        continue
+    with open(path, "r", encoding="utf-8") as f:
+        s = f.read()
+    for old, new in replacements:
+        s = s.replace(old, new)
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(s)
 
-  <section>
-    <div class="wrap">
-      <h2>Выполненные объекты</h2>
-      <p class="sub">Примеры реализованных проектов и подготовленные слоты для новых объектов</p>
-      <div id="worksList" class="grid-3"></div>
-    </div>
-  </section>
+# 3. Убираем пустые секции объектов и отзывов с главной (index.html)
+with open("index.html", "r", encoding="utf-8") as f:
+    idx = f.read()
+for marker in ['id="worksList"', 'id="reviewsList"']:
+    pos = idx.find(marker)
+    if pos != -1:
+        sec_start = idx.rfind("<section", 0, pos)
+        sec_end = idx.find("</section>", pos) + len("</section>")
+        if sec_start != -1 and sec_end != -1:
+            idx = idx[:sec_start] + idx[sec_end:]
+with open("index.html", "w", encoding="utf-8") as f:
+    f.write(idx)
 
-  <section style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-    <div class="wrap">
-      <h2>Отзывы заказчиков</h2>
-      <p class="sub">Реальные оценки клиентов после сдачи объектов</p>
-      <div id="reviewsList" class="grid-3"></div>
+# 4. Наполняем ceny.html факторами расчёта и формой (с обязательным полем Город)
+with open("ceny.html", "r", encoding="utf-8") as f:
+    ceny = f.read()
+ceny_block = '''<section style="background:#fff;border-top:1px solid var(--line)"><div class="wrap">
+  <div id="servicesList" class="grid-3"></div>
+  <div class="grid-2" style="margin-top:32px;align-items:start">
+    <div class="card" style="background:var(--bg)">
+      <h3>От чего зависит итоговая стоимость</h3>
+      <ul class="list">
+        <li>Тип покрытия и способ укладки (замковой, клеевой, прямая или диагональная раскладка)</li>
+        <li>Состояние стяжки и необходимость предварительной шлифовки, обеспыливания и грунтования</li>
+        <li>Общая площадь помещения, количество дверных проёмов и сложных примыканий</li>
+        <li>Необходимость монтажа плинтусов, порожков и стыковочных профилей</li>
+      </ul>
     </div>
-  </section>
-
-  <section>
-    <div class="wrap">
-      <h2>Частые вопросы</h2>
-      <p class="sub">Ответы по срокам, подготовке основания и оформлению</p>
-      <div id="faqList" class="card"></div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap foot-grid">
-    <div>
-      <h4>ЭТАЛОН ПОЛА</h4>
-      <p>Сервис организации работ по укладке напольных покрытий по всей России. Расчёт стоимости за 5 минут, подбор проверенных мастеров и контроль качества.</p>
-    </div>
-    <div>
-      <h4>Разделы</h4>
-      <a href="uslugi.html">Услуги</a>
-      <a href="ceny.html">Цены на укладку</a>
-      <a href="raboty.html">Выполненные работы</a>
-      <a href="kontakty.html">Контакты и реквизиты</a>
-    </div>
-    <div>
-      <h4>Контакты</h4>
-      <a data-phone href="tel:+79694289101">+7 969 428-91-01</a>
-      <a href="mailto:igor-lebedev21@mail.ru">igor-lebedev21@mail.ru</a>
-      <p>Ежедневно с 09:00 до 21:00</p>
-    </div>
+    <form id="leadForm" class="card form-grid">
+      <div><label>Ваше имя *</label><input type="text" name="name" placeholder="Например, Александр" required></div>
+      <div><label>Телефон *</label><input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required></div>
+      <div><label>Город *</label><input type="text" name="city" placeholder="Ваш город" required></div>
+      <div><label>Тип покрытия</label><select name="service"><option>Укладка кварцвинила и SPC</option><option>Укладка паркетной доски</option><option>Укладка ламината</option><option>Настил линолеума и ковролина</option><option>Подготовка основания</option><option>Монтаж плинтуса и порожков</option></select></div>
+      <div><label>Площадь, м²</label><input type="number" name="area" placeholder="Например, 45"></div>
+      <div><label>Фото пола (по желанию)</label><input type="file" name="photos" accept="image/*" multiple></div>
+      <div class="full"><button type="submit" class="btn btn-gold" style="width:100%">Получить расчёт за 5 минут</button><div id="formStatus" class="status-msg"></div></div>
+    </form>
   </div>
-  <div class="wrap legal">
-    ИП / Самозанятый (НПД): Лебедев Игорь Сергеевич • ИНН 184003578535 • Информация на сайте не является публичной офертой.
-  </div>
-</footer>
+</div></section>'''
+s1 = ceny.find('<section style="background:#fff')
+s2 = ceny.find('</section>', s1) + len('</section>')
+if s1 != -1:
+    ceny = ceny[:s1] + ceny_block + ceny[s2:]
+with open("ceny.html", "w", encoding="utf-8") as f:
+    f.write(ceny)
 
-<div class="mob-bar">
-  <a class="btn btn-outline btn-sm" data-phone href="tel:+79694289101">Позвонить</a>
+print("ALL_FILES_UPDATED_SUCCESSFULLY")
+PY
+rm -f raboty.html
 
-  <a class="btn btn-gold btn-sm" href="#calc">Расчёт за 5 мин</a>
-</div>
-<script src="data.js"></script>
-<script src="app.js"></script>
-</body>
-</html>
+cd ~/Desktop/etalonpola_v2 && cat << 'EOF' > fix.py
+import glob
+
+with open("data.js", "w", encoding="utf-8") as f:
+    f.write('''const SITE_DATA = {
+  brand: "ЭТАЛОН ПОЛА",
+  phoneDisplay: "+7 969 428-91-01",
+  phoneHref: "tel:+79694289101",
+  email: "igor-lebedev21@mail.ru",
+  inn: "184003578535",
+  telegramUrl: "",
+  maxUrl: "",
+  metrikaId: "",
+  workerHost: "api." + "etalonpola.ru",
+  services: [
+    { id: "spc", title: "Укладка кварцвинила и SPC", price: "Расчёт за 5 минут", desc: "Замковой и клеевой кварцвинил из материала заказчика, подрезка под дверные коробки, стыковка без порожков." },
+    { id: "parquet", title: "Укладка паркетной доски", price: "Расчёт за 5 минут", desc: "Плавающий способ и приклеивание к основанию на клей с контролем влажности стяжки." },
+    { id: "laminate", title: "Укладка ламината", price: "Расчёт за 5 минут", desc: "Прямая и диагональная раскладка, укладка подложки и сборка замковых соединений без зазоров." },
+    { id: "linoleum", title: "Настил линолеума и ковролина", price: "Расчёт за 5 минут", desc: "Раскрой, фиксация, холодная сварка швов для жилых и коммерческих помещений." },
+    { id: "prep", title: "Подготовка основания", price: "Расчёт за 5 минут", desc: "Шлифовка перепадов, обеспыливание, грунтование и локальное выравнивание перед укладкой." },
+    { id: "skirting", title: "Монтаж плинтуса и порожков", price: "Расчёт за 5 минут", desc: "Установка МДФ, дюрополимера, алюминиевого профиля и аккуратная подрезка углов." }
+  ],
+  works: [],
+  reviews: [],
+  faq: [
+    { q: "Как происходит расчёт стоимости за 5 минут?", a: "Вы отправляете площадь, тип покрытия и при желании фото основания — мы сразу оцениваем объём работ и называем ориентировочную стоимость." },
+    { q: "Работаете из материала заказчика?", a: "Да, мы выполняем профессиональный монтаж напольных покрытий из вашего материала и при необходимости подскажем по совместимости клея, грунтовки и подложки." },
+    { q: "Как оформляется оплата?", a: "Работаем официально (НПД / ИП Лебедев И. С., ИНН 184003578535), формируем чеки и закрывающие документы для частных заказчиков и организаций." }
+  ]
+};
+''')
