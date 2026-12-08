@@ -21,13 +21,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const srvBox = document.getElementById("servicesList");
   if (srvBox) {
-    const isMain = !!document.getElementById("leadForm");
     srvBox.innerHTML = SITE_DATA.services.map(s => `
       <article class="card">
         <span class="tag">${s.price}</span>
         <h3>${s.title}</h3>
         <p>${s.desc}</p>
-        <a href="${isMain ? "#calc" : "index.html#calc"}" class="btn btn-outline btn-sm" data-pick="${s.title}">Рассчитать за 5 минут</a>
+        <a href="#calc" class="btn btn-outline btn-sm" data-pick="${s.title}">Рассчитать за 5 минут</a>
       </article>
     `).join("");
     srvBox.querySelectorAll("[data-pick]").forEach(btn => {
@@ -48,6 +47,24 @@ document.addEventListener("DOMContentLoaded", () => {
     `).join("");
   }
 
+  // Ползунок площади в квизе
+  const range = document.getElementById("areaRange");
+  const areaInp = document.querySelector("input[name='area']");
+  const areaVal = document.getElementById("areaVal");
+  if (range && areaInp && areaVal) {
+    range.addEventListener("input", () => {
+      areaInp.value = range.value;
+      areaVal.textContent = range.value + " м²";
+    });
+    areaInp.addEventListener("input", () => {
+      if (areaInp.value) {
+        range.value = Math.min(200, Math.max(10, areaInp.value));
+        areaVal.textContent = areaInp.value + " м²";
+      }
+    });
+  }
+
+  // Отправка формы в Telegram через шлюз api.etalonpola.ru
   const form = document.getElementById("leadForm");
   if (form) {
     form.addEventListener("submit", async (e) => {
@@ -58,14 +75,17 @@ document.addEventListener("DOMContentLoaded", () => {
       btn.textContent = "Отправляем заявку...";
       status.className = "status-msg";
 
+      const extras = Array.from(form.querySelectorAll("input[name='extra']:checked")).map(c => c.value);
+
       const text = [
         "Новая заявка с сайта ЭТАЛОН ПОЛА",
         "",
         "Имя: " + form.name.value,
         "Телефон: " + form.phone.value,
-        "Город: " + form.city.value,
+        "Город: " + (form.city ? form.city.value : "-"),
         "Покрытие: " + (form.service ? form.service.value : "-"),
         "Площадь: " + (form.area && form.area.value ? form.area.value + " м²" : "Не указана"),
+        "Доп. работы: " + (extras.length ? extras.join(", ") : "Не выбраны"),
         "Комментарий: " + (form.comment && form.comment.value ? form.comment.value : "-"),
         "Страница: " + document.title
       ].join("\n");
@@ -93,8 +113,9 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         status.className = "status-msg status-ok";
-        status.textContent = "Заявка принята! Рассчитаем стоимость и свяжемся с вами в течение 5 минут.";
+        status.textContent = "Заявка принята! Оценим объём работ и свяжемся с вами в течение 5 минут.";
         form.reset();
+        if (areaVal) areaVal.textContent = "45 м²";
       } catch (err) {
         clearTimeout(timer);
         status.className = "status-msg status-err";
@@ -105,17 +126,18 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
+
+  // Сетка скриншотов отзывов с Авито (9 шт.)
+  const revGrid = document.getElementById("avitoReviews");
+  if (revGrid) {
+    let cards = "";
+    for (let i = 1; i <= 9; i++) {
+      cards += `<div class="card" style="padding:10px;cursor:zoom-in" onclick="openRev('images/rev-${i}.png')"><img src="images/rev-${i}.png" alt="Отзыв с Авито №${i}" loading="lazy" style="width:100%;border-radius:8px"></div>`;
+    }
+    revGrid.innerHTML = cards;
+  }
 });
 
-document.addEventListener("DOMContentLoaded", () => {
-  const revGrid = document.getElementById("avitoReviews");
-  if (!revGrid) return;
-  let cards = "";
-  for (let i = 1; i <= 9; i++) {
-    cards += `<div class="card" style="padding:10px;cursor:zoom-in" onclick="openRev('images/rev-${i}.png')"><img src="images/rev-${i}.png" alt="Отзыв с Авито №${i}" loading="lazy" style="width:100%;border-radius:8px"></div>`;
-  }
-  revGrid.innerHTML = cards;
-});
 function openRev(src) {
   const m = document.createElement("div");
   m.style.cssText = "position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:999;display:flex;align-items:center;justify-content:center;padding:16px;cursor:zoom-out";
