@@ -25,7 +25,7 @@ document.addEventListener("DOMContentLoaded", () => {
     '<div class="full" style="display:flex;flex-wrap:wrap;gap:12px;font-size:13px"><label><input type="checkbox" name="extra" value="Монтаж плинтуса"> Монтаж плинтуса</label><label><input type="checkbox" name="extra" value="Подготовка основания"> Подготовка основания</label></div>',
     '<div><label>Ваше имя *</label><input type="text" name="name" required></div>',
     '<div><label>Телефон *</label><input type="tel" name="phone" required></div>',
-    '<div><label>Город *</label><input type="text" name="city" required></div>',
+    '<div><label>Город и район (или улица) *</label><input type="text" name="city" placeholder="Например: Ижевск, Устиновский р-н" required></div>',
     '<div><label>Фото пола</label><input type="file" name="photos" accept="image/*" multiple></div>',
     '<div class="full"><button type="submit" class="btn btn-gold" style="width:100%">Получить расчёт за 5 минут</button><div id="formStatus" class="status-msg"></div></div>',
     '</form></div></section>',
